@@ -18,7 +18,7 @@ public class App extends Application {
         centralStage = stage;
         FXMLLoader fxmlLoader = new FXMLLoader(App.class.getResource("/views/getAll.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 600, 600);
-        stage.setTitle("Hello!");
+        stage.setTitle("Main");
         stage.setScene(scene);
         stage.show();
     }

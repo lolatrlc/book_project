@@ -8,12 +8,13 @@
 <?import javafx.scene.layout.VBox?>
 
 <VBox alignment="CENTER" prefHeight="600.0" prefWidth="600.0" spacing="20.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.controllers.GetAllController">
+    <fx:include source="menu.fxml" />
     <Label fx:id="welcomeText" />
     <Button onAction="#GetAllController" text="Get all books/REFRESH" />
     <TableView fx:id="bookTable" prefHeight="200.0" prefWidth="200.0">
         <columns>
-            <TableColumn fx:id="titleColumn" prefWidth="97.0" text="Book title" />
-            <TableColumn fx:id="authorColumn" prefWidth="102.0" text="Book author" />
+            <TableColumn fx:id="titleColumn" prefWidth="150.0" text="Book title" />
+            <TableColumn fx:id="authorColumn" prefWidth="150.0" text="Book author" />
         </columns>
     </TableView>
 </VBox>
